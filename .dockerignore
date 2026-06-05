@@ -1,0 +1,6 @@
+.venv
+__pycache__
+*.pyc
+.git
+audit.log
+zero_touch_ops.db
